@@ -1,0 +1,446 @@
+{
+  "base_url": "https://liminbo25.github.io/kentysill-2327-images/",
+  "colors": [
+    {
+      "color": "Brown",
+      "key": "brown",
+      "rows": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "files": [
+        [
+          1,
+          "Brown1.png"
+        ],
+        [
+          2,
+          "Brown2.png"
+        ],
+        [
+          3,
+          "Brown3.png"
+        ],
+        [
+          4,
+          "Brown4.png"
+        ],
+        [
+          5,
+          "Brown5.png"
+        ]
+      ]
+    },
+    {
+      "color": "Deep Blue",
+      "key": "deep-blue",
+      "rows": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "files": [
+        [
+          1,
+          "Deep Blue1.png"
+        ],
+        [
+          2,
+          "Deep Blue2.png"
+        ],
+        [
+          3,
+          "Deep Blue3.png"
+        ],
+        [
+          4,
+          "Deep Blue4.png"
+        ],
+        [
+          5,
+          "Deep Blue5.png"
+        ]
+      ]
+    },
+    {
+      "color": "Navy",
+      "key": "navy",
+      "rows": [
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "files": [
+        [
+          1,
+          "Navy1.png"
+        ],
+        [
+          2,
+          "Navy2.png"
+        ],
+        [
+          3,
+          "Navy3.png"
+        ],
+        [
+          4,
+          "Navy4.png"
+        ],
+        [
+          5,
+          "Navy5.png"
+        ]
+      ]
+    },
+    {
+      "color": "Red",
+      "key": "red",
+      "rows": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "files": [
+        [
+          1,
+          "Red1.png"
+        ],
+        [
+          2,
+          "Red2.png"
+        ],
+        [
+          3,
+          "Red3.png"
+        ],
+        [
+          4,
+          "Red4.png"
+        ],
+        [
+          5,
+          "Red5.png"
+        ]
+      ]
+    },
+    {
+      "color": "Hazy Lilac",
+      "key": "hazy-lilac",
+      "rows": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "files": []
+    },
+    {
+      "color": "Marsala",
+      "key": "marsala",
+      "rows": [
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "files": [
+        [
+          1,
+          "Marsala1.png"
+        ],
+        [
+          2,
+          "Marsala2.png"
+        ],
+        [
+          3,
+          "Marsala3.png"
+        ],
+        [
+          4,
+          "Marsala4.png"
+        ],
+        [
+          5,
+          "Marsala5.png"
+        ]
+      ]
+    },
+    {
+      "color": "Black",
+      "key": "black",
+      "rows": [
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "files": [
+        [
+          1,
+          "Black1.png"
+        ],
+        [
+          2,
+          "Black2.png"
+        ],
+        [
+          3,
+          "Black3.png"
+        ],
+        [
+          4,
+          "Black4.png"
+        ],
+        [
+          5,
+          "Black5.png"
+        ]
+      ]
+    },
+    {
+      "color": "White",
+      "key": "white",
+      "rows": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "files": [
+        [
+          1,
+          "White1.png"
+        ],
+        [
+          2,
+          "White2.png"
+        ],
+        [
+          3,
+          "White3.png"
+        ],
+        [
+          4,
+          "White4.png"
+        ],
+        [
+          5,
+          "White5.png"
+        ]
+      ]
+    },
+    {
+      "color": "Coffee",
+      "key": "coffee",
+      "rows": [
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "files": [
+        [
+          1,
+          "Coffee1.png"
+        ],
+        [
+          2,
+          "Coffee2.png"
+        ],
+        [
+          3,
+          "Coffee3.png"
+        ],
+        [
+          4,
+          "Coffee4.png"
+        ],
+        [
+          5,
+          "Coffee5.png"
+        ]
+      ]
+    },
+    {
+      "color": "Olive Green",
+      "key": "olive-green",
+      "rows": [
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "files": [
+        [
+          1,
+          "Olive Green1.png"
+        ],
+        [
+          2,
+          "Olive Green2.png"
+        ],
+        [
+          3,
+          "Olive Green3.png"
+        ],
+        [
+          4,
+          "Olive Green4.png"
+        ],
+        [
+          5,
+          "Olive Green5.png"
+        ]
+      ]
+    },
+    {
+      "color": "Hot Pink",
+      "key": "hot-pink",
+      "rows": [
+        57,
+        58,
+        59,
+        60,
+        61
+      ],
+      "files": [
+        [
+          1,
+          "Hot Pink1.png"
+        ],
+        [
+          2,
+          "Hot Pink2.png"
+        ],
+        [
+          3,
+          "Hot Pink3.png"
+        ],
+        [
+          4,
+          "Hot Pink4.png"
+        ],
+        [
+          5,
+          "Hot Pink5.png"
+        ]
+      ]
+    },
+    {
+      "color": "Black Leopard",
+      "key": "black-leopard",
+      "rows": [
+        62,
+        63,
+        64,
+        65,
+        66
+      ],
+      "files": [
+        [
+          5,
+          "Leopard Black5.png"
+        ]
+      ]
+    },
+    {
+      "color": "Leopard",
+      "key": "leopard",
+      "rows": [
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "files": [
+        [
+          5,
+          "Leopard5.png"
+        ]
+      ]
+    },
+    {
+      "color": "Aquamarine",
+      "key": "aquamarine",
+      "rows": [
+        72,
+        73,
+        74,
+        75,
+        76
+      ],
+      "files": [
+        [
+          1,
+          "Aquamarine1.png"
+        ],
+        [
+          2,
+          "Aquamarine2.png"
+        ],
+        [
+          3,
+          "Aquamarine3.png"
+        ],
+        [
+          4,
+          "Aquamarine4.png"
+        ],
+        [
+          5,
+          "Aquamarine5.png"
+        ]
+      ]
+    },
+    {
+      "color": "Mustard Yellow",
+      "key": "mustard-yellow",
+      "rows": [
+        77,
+        78,
+        79,
+        80,
+        81
+      ],
+      "files": [
+        [
+          1,
+          "Mustardyellow1.png"
+        ],
+        [
+          2,
+          "Mustardyellow2.png"
+        ],
+        [
+          3,
+          "Mustardyellow3.png"
+        ],
+        [
+          4,
+          "Mustardyellow4.png"
+        ],
+        [
+          5,
+          "Mustardyellow5.png"
+        ]
+      ]
+    }
+  ]
+}
